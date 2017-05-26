@@ -8,9 +8,9 @@ In order to enable Email and SMS notifications, an valid **Gmail address** is ne
 
 The user can add email credentials by going to "settings.py" under the BEMOSS&trade; main folder, then navigate to the NOTIFICATION section under the settings.py file, and then change the values described below:
 
-*  **fromaddr**:  replace 'Your Email' with your valid Gmail address 
-*  **username**:  replace 'Your Email' with your valid Gmail address
-*  **password**:  replace 'Your Password' with your valid email account password
+*  **fromaddr**:  replace "Your Email" with your valid Gmail address 
+*  **username**:  replace "Your Email" with your valid Gmail address
+*  **password**:  replace "Your Password" with your valid email account password
 
 Email settings for notifications is shown below.
 
