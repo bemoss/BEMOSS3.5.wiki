@@ -81,7 +81,7 @@ After VirtualBox is installed and the Linux Ubuntu image has been downloaded, th
 
 <img src="https://github.com/bemoss/wiki_images/blob/354b19454c97d4ee8255efcf3fdcd65548d2eb07/chooseimage.PNG" width="600">
 
-* Click "Install Ubuntu". The virtual machine will now have the Linux Ubuntu installed.
+* Click "Install Ubuntu". This will take about an hour. The virtual machine will now have the Linux Ubuntu installed.
 
 <img src="https://github.com/bemoss/wiki_images/blob/354b19454c97d4ee8255efcf3fdcd65548d2eb07/installubuntu.PNG" width="600">
 
