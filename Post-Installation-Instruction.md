@@ -86,13 +86,13 @@ Change the ip (highlighted in yellow) inside "address" line into your system's i
 <img src="https://github.com/bemoss/wiki_images/blob/393d675dd77d975c343a128823bc0d4bb7611667/jsonop.PNG" width="600">
 
 # Step 5 - Configure WattStopper Bacnet Device
-Open the "WattStopper_devices.csv" located in DeviceAPI.device_details folder, as shown below.
+Open the "wattstopper_config.csv" located in DeviceAPI/Bacnetdata folder, as shown below.
 <img src="https://github.com/bemoss/wiki_images/blob/442e4cbc6f9fc69db030d445b89132d0fa17a119/modbusandwattstoper.PNG" width="600"><br>
-Fill in the ModelName column with Wattstoper devices' model name you want to connected to your BEMOSS&trade; system according to the following instruction.<br>
+
+A Wattstopper controller can be configured with any number of devices. Assign a unique number preferably serially to each device in the network and fill the Device Number column such that each wattstopper device to be discovered by BEMOSS&trade is addressed; system according to the following instruction.<br>
 
 <img src="https://github.com/bemoss/wiki_images/blob/442e4cbc6f9fc69db030d445b89132d0fa17a119/wattstopper.PNG" width="600"><br>
-A Wattstopper controller can be configured with any number of devices. To discover all the devices behind a Wattstopper controller, the connected device model name must be entered in the WattStopper_devices.csv located within DeviceAPI/device_details folder. Presently, BEMOSS&trade; supports LMBC-300, LMPL-201, LMLS-400 models. Hence, the entry can be any one or any two or all the 3 models. Additionally, any changes to the property ID of Wattstopper devices can be updated by updating the property column on corresponding BACnet property in this file.
-
+Presently, BEMOSS&trade; supports LMLS-400(Light sensor), LMRC-211(Lighting load), LMPL-201(Wattstopper plug load) models. Hence, entry can be any of the devices. Hence, corresponding to each Device add readable properties as reference points. In the case of the Lighting load, readable properties are DIMMER and VOLTAGE, whereas in the case of Plug load readable properties are named RELAY and in the case of Light sensor readable point is named ILLUMINATION. Hence, the excel file has rows equal to the number of points the device has. Finally, update the index as per the object list which is generated for the watt stopper. 
 # Step 6 - Configure Modbus Device
 Open the "modbus_devices.csv" file located in DeviceAPI.device_details folder, as shown below.
 <img src="https://github.com/bemoss/wiki_images/blob/b0846c899b60f20320a1daddce6569be331159d2/wattstopperandmodbus.PNG" width="600"><br>
