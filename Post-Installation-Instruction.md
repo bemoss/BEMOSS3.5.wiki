@@ -85,7 +85,8 @@ By typing `$ gedit #your_bemoss_main_folder_path/multinode_data.json` in termina
 Change the ip (highlighted in yellow) inside "address" line into your system's ip address, as shown below. <br>
 <img src="https://github.com/bemoss/wiki_images/blob/393d675dd77d975c343a128823bc0d4bb7611667/jsonop.PNG" width="600">
 
-# Step 5 - Configure WattStopper Bacnet Device
+# Step 5 - Configure WattStopper BACnet Device (Optional)
+If you have WattStopper load controllers, please follow the steps below to allow BEMOSS&trade; connection with such devices.
 Open the "wattstopper_config.csv" located in DeviceAPI/Bacnetdata folder, as shown below.
 <img src="https://github.com/bemoss/wiki_images/blob/master/folder.PNG" width="600"><br>
 
@@ -93,7 +94,9 @@ A Wattstopper controller can be configured with any number of devices. Assign a 
 
 <img src="https://github.com/bemoss/wiki_images/blob/master/wiki.PNG" width="600"><br>
 Presently, BEMOSS&trade; supports LMLS-400(Light sensor), LMRC-211(Lighting load), LMPL-201(Wattstopper Plug Load) models. Hence, the entry can be any of the devices. Corresponding to each Device Number add readable properties into Reference point names in capital letters. In the case of the Lighting load, readable properties are DIMMER and VOLTAGE, whereas in the case of Plug load readable properties are named RELAY and in the case of Light sensor readable point is named ILLUMINATION. Hence, when each device has the number of rows equal to the number of readable properties. Finally, update the index of the property as per the object list which is generated for the watt stopper. 
-# Step 6 - Configure Modbus Device
+
+# Step 6 - Configure Modbus Device (Optional)
+If you have Modbus devices, please follow the instruction below to allow BEMOSS&trade; to connect to such devices.
 Open the "modbus_devices.csv" file located in DeviceAPI.device_details folder, as shown below.
 <img src="https://github.com/bemoss/wiki_images/blob/b0846c899b60f20320a1daddce6569be331159d2/wattstopperandmodbus.PNG" width="600"><br>
 Fill in the Slave_id, ModelName, VendorName and MacAddress columns according to the following instruction.<br>
@@ -101,7 +104,16 @@ Fill in the Slave_id, ModelName, VendorName and MacAddress columns according to 
 
 Any Modbus slave device within the network is assigned a unique slave ID which is configured using DIP Switches or vendor specific configure pages. Slave_id column should have slave IDs of the devices present in the network. ModelName, VendorName and MacAddress are device specific details of the mentioned slave id. These are typically the model, vendor, mac details of the device which can be any string of characters.BEMOSS&trade; requires model name and mac address to be unique for each entry. Mac address can be any unique number which appears to be specific to the device such as serial number or product number found labelled on top of the device. This can be any value but should be unique.<br>
 
-# Step 7 - Reboot system & Finish
+# Step 7 - Configure an email service (Optional)
+Please follow the instruction [here](https://github.com/bemoss/BEMOSS3.5/wiki/Set-up-Email-notification) to configure your email service.  Configuring an email service will enable your BEMOSS&trade; to send alerts via email and SMS.
+
+# Step 8 - Configure a weather service (Optional)
+Please follow the instruction [here](https://github.com/bemoss/BEMOSS3.5/wiki/Set-up-weather-service) to configure your weather service.  Setting up weather service will enable your BEMOSS&trade; to receive weather data from Weather Underground.
+
+# Step 9 - Running BEMOSS&trade; in a multi-node environment (Optional)
+Please follow the instruction [here](https://github.com/bemoss/BEMOSS3.5/wiki/Multi-node-configuration) to configure your BEMOSS&trade; to run in a multi-node environment.
+
+# Step 10 - Reboot system & Finish
 Now, you are almost there! Please reboot your system again for database to reconfigure itself, before complete the BEMOSS&trade; installation!
 <br>
 After the system restart, please go to [Get started](https://github.com/bemoss/BEMOSS3.5/wiki/Get-Started) to see how to start using BEMOSS&trade;!
