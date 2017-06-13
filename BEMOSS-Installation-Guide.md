@@ -18,10 +18,14 @@ The BEMOSS&trade; Launcher Wizard provides the quickest way to install/run BEMOS
 
 Please click [this link](https://github.com/bemoss/BEMOSS3.5/wiki/Installing-BEMOSS-Launcher-Wizard) to install BEMOSS&trade; Launcher Wizard. Please do this in your VirtualBox/virtual machine environment.
 
+<br>
 
 # **Step 3. BEMOSS&trade; 3.5 Installation**
-Next step, we are going to use BEMOSS™ Launcher Wizard to install the entire BEMOSS™ system HERE.
+Next step, we are going to use BEMOSS™ Launcher Wizard to install the entire BEMOSS™ system [__HERE__](https://github.com/bemoss/BEMOSS3.5/wiki/Installing-BEMOSS-from-the-Wizard).
 
+
+<br>
+<br>
 
 
 **Congratulations!** After completing Steps 1-2 above, you already have BEMOSS&trade; installed on your system. Please click [this link](https://github.com/bemoss/BEMOSS3.5/wiki/Get-Started) to see how you can start BEMOSS&trade; OS and navigate BEMOSS&trade; WEB UI.
