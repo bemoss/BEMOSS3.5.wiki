@@ -32,9 +32,7 @@ Navigate to that directory (home directory is selected for this installation gui
 After you clone the BEMOSS&trade; repo, you should be able to see the GUI folder inside BEMOSS&trade; main folder, where the BEMOSS&trade; Launcher Wizard located:<br>
 <img src="https://github.com/bemoss/wiki_images/blob/887d15642a7433b50d065fe752096121eaaa9766/bemoss3.5folder.PNG" width="600">
 
-At this moment, you already have BEMOSS&trade; Launcher Wizard on your computer. Next step, we are going to use BEMOSS&trade; Launcher Wizard to install the entire BEMOSS&trade; system. <br>
-
-Please find the installation instruction [__HERE__](https://github.com/bemoss/BEMOSS3.5/wiki/Installing-BEMOSS-from-the-Wizard).
+At this moment, you already have BEMOSS&trade; Launcher Wizard on your computer. Next step, we are going to use BEMOSS&trade; Launcher Wizard to install the entire BEMOSS&trade; system [__HERE__](https://github.com/bemoss/BEMOSS3.5/wiki/Installing-BEMOSS-from-the-Wizard).
 
 -------------------------------------
 
