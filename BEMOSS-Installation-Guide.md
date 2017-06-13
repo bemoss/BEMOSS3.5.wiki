@@ -10,22 +10,13 @@ BEMOSS&trade; requires Ubuntu OS. If you already have a clean Ubuntu system avai
 
 # **Step 2. BEMOSS&trade; 3.5 Installation**
 
-BEMOSS&trade; 3.5 comprises:
+The BEMOSS&trade; Launcher Wizard provides the quickest way to install/run BEMOSS&trade; on your Linux machine.
 
-1. __BEMOSS&trade; Launcher Wizard__<br>
-This is the front end that aids in installing and launching BEMOSS&trade; 3.5. It also has advanced settings that help manage the operation of BEMOSS&trade;. The BEMOSS&trade; launcher wizard is the first thing you need to download since it allows you to install BEMOSS&trade; OS and BEMOSS&trade; WEB UI. After the BEMOSS&trade; launcher wizard is downloaded, and attempt is made to start BEMOSS&trade;, it will prompt the user to download and install BEMOSS&trade;. Then. the rest of the BEMOSS&trade; platform (i.e., BEMOSS&trade; OS and BEMOSS&trade; WEB UI) will be downloaded and installed.
+<p align="center">
+  <img src="https://github.com/bemoss/wiki_images/blob/master/bemoss_GUI.PNG" alt="BEMOSS GUI"/>
+</p>
 
-2. __BEMOSS&trade; OS__<br>
-This is the core of BEMOSS&trade;. It consists of various BEMOSS&trade; agents, VOLTTRON&trade; platform, and associated libraries to carry out BEMOSS&trade; functions. 
-
-3. __BEMOSS&trade; WEB UI__<br>
-This provides the webserver front end for BEMOSS&trade;. The user interacts with BEMOSS&trade; using different web pages, which are locally hosted. The BEMOSS&trade; WEB UI is developed using django framework. 
-
-
-Please click the link below to access the BEMOSS&trade; launcher wizard page, which allows you to download the BEMOSS&trade; launcher wizard. 
-
-* [BEMOSS&trade; Launcher Wizard](https://github.com/bemoss/BEMOSS3.5/wiki/BEMOSS-Launcher-Wizard)
-
+Please click [this link](https://github.com/bemoss/BEMOSS3.5/wiki/Installing-BEMOSS-Launcher-Wizard) to install BEMOSS&trade; Launcher Wizard. Please do this in your VirtualBox/virtual machine environment.
 
 
 
