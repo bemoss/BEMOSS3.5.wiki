@@ -75,7 +75,7 @@ If your IP does not start with '192.168.10', you should follow your own IP for t
 <br>
 Make sure your changes are saved, then close these configure files.
 
-# Step 4 - Configure Multinode_data Json File
+# Step 4 - Configure BEMOSS IP Address
 Open the multinode_data.json file inside your BEMOSS&trade; main folder, as highlighted in the picture below. <br>
 <img src="https://github.com/bemoss/wiki_images/blob/f742abdfa7b0e8e2562cf96f4bb593ca6d9bfcc8/multinode.PNG" width="600">
 
