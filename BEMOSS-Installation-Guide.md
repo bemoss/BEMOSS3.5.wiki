@@ -8,7 +8,7 @@
 
 BEMOSS&trade; requires Ubuntu OS. If you already have a clean Ubuntu system available, you can skip this step. Otherwise, [please follow the instruction here to download and install Ubuntu 16.04 on a virtual machine](https://github.com/bemoss/BEMOSS3.5/wiki/Ubuntu-Installation).
 
-# **Step 2. BEMOSS&trade; 3.5 Installation**
+# **Step 2. BEMOSS&trade; Launcher Wizard Installation**
 
 The BEMOSS&trade; Launcher Wizard provides the quickest way to install/run BEMOSS&trade; on your Linux machine.
 
@@ -18,6 +18,9 @@ The BEMOSS&trade; Launcher Wizard provides the quickest way to install/run BEMOS
 
 Please click [this link](https://github.com/bemoss/BEMOSS3.5/wiki/Installing-BEMOSS-Launcher-Wizard) to install BEMOSS&trade; Launcher Wizard. Please do this in your VirtualBox/virtual machine environment.
 
+
+# **Step 3. BEMOSS&trade; 3.5 Installation**
+Next step, we are going to use BEMOSS™ Launcher Wizard to install the entire BEMOSS™ system HERE.
 
 
 
