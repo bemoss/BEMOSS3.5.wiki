@@ -15,12 +15,12 @@ If you have not configured PostgreSQL for multi-node during BEMOSS&trade; instal
 
 **Step 1. Configuring the Core**<br>
 Please navigate to BEMOSS&trade; main folder, find the 'multinode_data.json' and open it using a text editor. Then, modify the "know_nodes" entry by appending all the BEMOSS&trade; nodes' information to the end of the list, as shown below. All the BEMOSS&trade; core and nodes information should be included in this entry. And please make sure information of the BEMOSS&trade; core as the first element and keep "this_node" as the name of BEMOSS&trade; core<br>
-<img src="https://github.com/bemoss/wiki_images/blob/03fbdc9dd75d5a96ce388b1f5db7aa0cfa3d819d/multinodejsoncore.PNG" width="600"><br>
+<img src="https://github.com/bemoss/wiki_images/multinode.PNG" width="600"><br>
 
 **Step2. Configuring the Nodes**<br>
 Similar to the core, please navigate to BEMOSS&trade; main folder, find 'multinode_data.json' and open it using a text editor. Keep the content of "know_nodes" as exactly the same as what you did for BEMOSS&trade; core's 'multinode_data.json' file. And modify "this node" entry into the name of BEMOSS&trade; that you are operating at.<br>
 
-<img src="https://github.com/bemoss/wiki_images/blob/03fbdc9dd75d5a96ce388b1f5db7aa0cfa3d819d/multinodenode.PNG" width="600"><br>
+<img src="https://github.com/bemoss/wiki_images/multinode2.PNG" width="600"><br>
 
 In order to make the Email and SMS notifications working, a valid **Gmail address** needs to be set up for the nodes as well. This allows all email notifications to be sent through this email address. [Please follow the instruction here to set up email notification](https://github.com/bemoss/BEMOSS3.5/wiki/Set-up-Email-notification/).
 
