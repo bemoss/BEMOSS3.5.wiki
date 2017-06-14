@@ -11,6 +11,7 @@ Please follow the steps below:
 # Step 1 - Modify Configure Files
 This step is to be done in both BEMOSS&trade; node and core.
 <br>
+<br>
 Open the BEMOSS™ Launcher Wizard Main Panel.  Click the Advanced Setting button. Click the Database tab. Click the Open Configure File button, two Postgresql configure files will be open automatically. 
 
 The configure file (pg_hba.conf) should be updated using the following steps:<br>
@@ -66,10 +67,13 @@ Note: If you did not use the same Cassandra cluster name, username and password 
 
 **Step 4. Configure Multi-node Public-Private Key**<br>
 Two sets of public/private keys are randomly generated at BEMOSS&trade; installation time. However, the public keys need to be exchanged between the node and the core.  
-
+<br>
+<br>
 To do this, please navigate to BEMOSS3.5>>Agents>>MultiNodeAgent>>public_keys folder. 
 <br>
+<br>
 For the BEMOSS&trade; Core, please provide "client1.key" and "server1.key" to the BEMOSS&trade; node. In BEMOSS&trade; node, please replace these files (overriding your existing files) in your public_keys folder.
+<br>
 <br>
 For the BEMOSS&trade; Node, please provide "client2.key" and "server2.key" to the BEMOSS&trade; core. In the BEMOSS&trade; Core, please replace these files (overriding your existing files) in your public_keys folder.
 
