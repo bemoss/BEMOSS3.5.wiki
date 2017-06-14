@@ -13,7 +13,7 @@ Open the BEMOSS™ Launcher Wizard Main Panel.  Click the Advanced Setting butto
 
 The configure file (pg_hba.conf) should be updated using the following steps:<br>
 
-Find the __line 92__, copy it and paste it as __line 93__, then change the IP of __line 93__ from '127.0.0.1' to your local IP. For example, if your IP address is '192.168.10.62', please make the change below.<br>
+Find the __line 92__, copy it and paste it as __line 93__ and __line 94__, then change the IP of __line 93__ from '127.0.0.1' to your BEMOSS CORE IP (for example 192.168.10.62); and change the IP of __line 94__from '127.0.0.1' to your BEMOSS node IP address (for example '192.168.10.xx')<br>
 
 Change from:<br>
 ```
@@ -24,7 +24,8 @@ To:<br>
 ```
 # IPv4 local connections:
 host    all             all             127.0.0.1/32            md5
-host    all             all             192.168.10.62/24        md5
+host    all             all             192.168.10.62/32        md5
+host    all             all             192.168.10.xx/32        md5
 ```
 
 This will allow your BEMOSS&trade; node(s), using other IP address inside the subnet(from 192.168.10.1 to 192.168.10.255), to access your BEMOSS&trade; core's Postgresql database.<br>
