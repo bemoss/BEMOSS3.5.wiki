@@ -44,19 +44,19 @@ The one listed as the first entry of "known nodes" list is the core BEMOSS&trade
 If you have not configured PostgreSQL for multi-node during BEMOSS&trade; installation, [please follow the instruction here](https://github.com/bemoss/BEMOSS3.5/wiki/Post-Installation-Instruction#case2).
 
 **Step 2.1 Configuring the Core**<br>
-Please navigate to BEMOSS&trade; main folder, find the 'multinode_data.json' and open it using a text editor. Then, modify the "know_nodes" entry by appending all the BEMOSS&trade; nodes' information to the end of the list, as shown below. All the BEMOSS&trade; core and nodes information should be included in this entry. And please make sure information of the BEMOSS&trade; core as the first element and keep "this_node" as the name of BEMOSS&trade; core<br>
+Please navigate to BEMOSS&trade; main folder, find the 'multinode_data.json' and open it using a text editor. Then, modify the "know_nodes" entry by appending all the BEMOSS&trade; nodes' information to the end of the list, as shown below. All the BEMOSS&trade; core and nodes information should be included in this entry (including their IP addresses). And please make sure information of the BEMOSS&trade; core as the first element and keep "this_node" as the name of BEMOSS&trade; core<br>
 <img src="https://github.com/bemoss/wiki_images/blob/master/multinode_n1.PNG" width="600"><br>
 
 **Step 2.2 Configuring the Node**<br>
-Similar to the core, please navigate to BEMOSS&trade; main folder, find 'multinode_data.json' and open it using a text editor. Keep the content of "know_nodes" as exactly the same as what you did for BEMOSS&trade; core's 'multinode_data.json' file. And modify "this node" entry into the name of BEMOSS&trade; that you are operating at.<br>
+Similar to the core, please navigate to BEMOSS&trade; main folder, find 'multinode_data.json' and open it using a text editor. Keep the content of "know_nodes" as exactly the same as what you did for BEMOSS&trade; core's 'multinode_data.json' file. And modify "this node" entry into the name of BEMOSS&trade; node that you are operating at.<br>
 
 <img src="https://github.com/bemoss/wiki_images/blob/master/multinode_n2.PNG" width="600"><br>
 
-In order to make the Email and SMS notifications working, a valid **Gmail address** needs to be set up for the nodes as well. This allows all email notifications to be sent through this email address. [Please follow the instruction here to set up email notification](https://github.com/bemoss/BEMOSS3.5/wiki/Set-up-Email-notification/).
+
 
 **Step 3. Configuring Cassandra**<br>
 In the BEMOSS&trade; main folder, please locate the "cassandra_settings.txt" file and put IP addresses of core and node(s) to "seeds" field in"cassandra_settings.txt" file, as shown below: <br>
-<img src="https://github.com/bemoss/wiki_images/blob/master/cassandra_setting.PNG" width="600">
+<img src="https://github.com/bemoss/wiki_images/blob/master/cassandra_setting.PNG">
   
 Note: If you did not use the same cassandra cluster name, username and password during the installation in all nodes and the core, as instructed in [the installation](https://github.com/bemoss/BEMOSS3.5/wiki/Installing-BEMOSS-from-the-Wizard), then it needs to be set properly now. For this, please go to BEMOSS&trade; main folder and delete "cassandra_settings.txt" from both the BEMOSS&trade; core and the BEMOSS&trade; node. After this, when you run BEMOSS&trade;, it should ask you for database parameters again. This time, please make sure to use same parameters for all nodes and the core. 
 
