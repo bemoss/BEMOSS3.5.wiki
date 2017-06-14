@@ -68,7 +68,6 @@ Note: If you did not use the same Cassandra cluster name, username and password 
 **Step 4. Configure Multi-node Public-Private Key**<br>
 Two sets of public/private keys are randomly generated at BEMOSS&trade; installation time. However, the public keys need to be exchanged between the node and the core.  
 <br>
-<br>
 To do this, please navigate to BEMOSS3.5>>Agents>>MultiNodeAgent>>public_keys folder. 
 <br>
 <br>
