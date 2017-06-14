@@ -43,22 +43,31 @@ The one listed as the first entry of "known nodes" list is the core BEMOSS&trade
 
 If you have not configured PostgreSQL for multi-node during BEMOSS&trade; installation, [please follow the instruction here](https://github.com/bemoss/BEMOSS3.5/wiki/Post-Installation-Instruction#case2).
 
-**Step 2.1 Configuring the Core**<br>
+**Step 2.1 Configure the Core**<br>
 Please navigate to BEMOSS&trade; main folder, find the 'multinode_data.json' and open it using a text editor. Then, modify the "know_nodes" entry by appending all the BEMOSS&trade; nodes' information to the end of the list, as shown below. All the BEMOSS&trade; core and nodes information should be included in this entry (including their IP addresses). And please make sure information of the BEMOSS&trade; core as the first element and keep "this_node" as the name of BEMOSS&trade; core<br>
 <img src="https://github.com/bemoss/wiki_images/blob/master/multinode_n1.PNG"><br>
 
-**Step 2.2 Configuring the Node**<br>
+**Step 2.2 Configure the Node**<br>
 Similar to the core, please navigate to BEMOSS&trade; main folder, find 'multinode_data.json' and open it using a text editor. Keep the content of "know_nodes" as exactly the same as what you did for BEMOSS&trade; core's 'multinode_data.json' file. And modify "this node" entry into the name of BEMOSS&trade; node that you are operating at.<br>
 
 <img src="https://github.com/bemoss/wiki_images/blob/master/multinode_n2.PNG"><br>
 
 
 
-**Step 3. Configuring Cassandra**<br>
+**Step 3. Configure Cassandra**<br>
 In the BEMOSS&trade; main folder, please locate the "cassandra_settings.txt" file and put IP addresses of core and node(s) to "seeds" field in"cassandra_settings.txt" file, as shown below: <br>
 <img src="https://github.com/bemoss/wiki_images/blob/master/cassandra_setting.PNG">
   
-Note: If you did not use the same cassandra cluster name, username and password during the installation in all nodes and the core, as instructed in [the installation](https://github.com/bemoss/BEMOSS3.5/wiki/Installing-BEMOSS-from-the-Wizard), then it needs to be set properly now. For this, please go to BEMOSS&trade; main folder and delete "cassandra_settings.txt" from both the BEMOSS&trade; core and the BEMOSS&trade; node. After this, when you run BEMOSS&trade;, it should ask you for database parameters again. This time, please make sure to use same parameters for all nodes and the core. 
+Note: If you did not use the same Cassandra cluster name, username and password during the installation in all nodes and the core, as instructed in [the installation](https://github.com/bemoss/BEMOSS3.5/wiki/Installing-BEMOSS-from-the-Wizard), then it needs to be set properly now. For this, please go to BEMOSS&trade; main folder and delete "cassandra_settings.txt" from both the BEMOSS&trade; core and the BEMOSS&trade; node. After this, when you run BEMOSS&trade;, it should ask you for database parameters again. This time, please make sure to use same parameters for all nodes and the core. 
+
+**Step 4. Configure Multi-node Public-Private Key**<br>
+To allow secure multi-node communications, please exchange the public keys (client and server) between the core and the node.  To do this, please navigate to BEMOSS3.5>>Agents>>MultiNodeAgent>>public_keys folder. 
+
+For the BEMOSS Core, please provide "client1.key" and "server1.key" to each BEMOSS node.
+For the BEMOSS Node X, please provide "clientX.key" and "serverX.key" to the BEMOSS core.
+
+For the BEMOSS Core, please save "clientX.key" and "serverX.key" to your public_keys folder.
+For the BEMOSS Node X, please save "client1.key" and "server1.key" to your public_keys folder.
 
 -------------------------------------
 [ [Back to WikiHome] ](https://github.com/bemoss/BEMOSS3.5/wiki)
