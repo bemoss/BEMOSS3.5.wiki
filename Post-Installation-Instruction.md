@@ -39,7 +39,6 @@ To:<br>
 `listen_addresses = '*'		# what IP address(es) to listen on;` <br>
 
 __2. pg_hba.conf__:<br>
-*Situation 1*: If you only plan to run a __single BEMOSS&trade;__ platform<br>
 Find the __line 92__, copy it and paste it as __line 93__, then change the IP of __line 93__ from '127.0.0.1' to your local IP. For example, if your IP address is '192.168.10.62', please make the change below.<br>
 Change from:<br>
 ```
@@ -53,26 +52,7 @@ To:<br>
 host    all             all             127.0.0.1/32            md5
 host    all             all             192.168.10.62/32        md5
 ```
-*Situation 2*: If you plan to run multiple BEMOSS&trade; platforms; as __Core-node structure__<br>
-Similar to Situation 1, please make the change below:<br>
-Change from:<br>
-```
-# IPv4 local connections:
-host    all             all             127.0.0.1/32            md5
-```
-To:<br>
-```
-# IPv4 local connections:
-host    all             all             127.0.0.1/32            md5
-host    all             all             192.168.10.1/24        md5
-```
 
-This will allow your BEMOSS&trade; node(s), using other IP address inside the subnet(from 192.168.10.1 to 192.168.10.255), to access your BEMOSS&trade; core's Postgresql database.<br>
-<br>
-__Please notice:__<br>
-If your IP does not start with '192.168.10', you should follow your own IP for the configuration. To be even more specific: if your IP address is '192.168.x.y', during the above mentioned configuration, add '192.168.x.y/32' and '192.168.x.1/24' respectively for situations 1 and 2.
-
-<br>
 Make sure your changes are saved, then close these configure files.
 
 # Step 4 - Configure BEMOSS IP Address
