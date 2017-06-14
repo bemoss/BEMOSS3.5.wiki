@@ -9,6 +9,8 @@ BEMOSS&trade; can be scaled using multiple nodes. While a BEMOSS&trade; node can
 Please follow the steps below:
 
 # Step 1 - Modify Configure Files
+This step is to be done in both BEMOSS&trade; node and core.
+<br>
 Open the BEMOSS™ Launcher Wizard Main Panel.  Click the Advanced Setting button. Click the Database tab. Click the Open Configure File button, two Postgresql configure files will be open automatically. 
 
 The configure file (pg_hba.conf) should be updated using the following steps:<br>
@@ -55,19 +57,22 @@ Similar to the core, please navigate to BEMOSS&trade; main folder, find 'multino
 
 
 **Step 3. Configure Cassandra**<br>
+This step is to be done in both BEMOSS&trade; node and core.
+
 In the BEMOSS&trade; main folder, please locate the "cassandra_settings.txt" file and put IP addresses of core and node(s) to "seeds" field in"cassandra_settings.txt" file, as shown below: <br>
 <img src="https://github.com/bemoss/wiki_images/blob/master/cassandra_setting.PNG">
   
 Note: If you did not use the same Cassandra cluster name, username and password during the installation in all nodes and the core, as instructed in [the installation](https://github.com/bemoss/BEMOSS3.5/wiki/Installing-BEMOSS-from-the-Wizard), then it needs to be set properly now. For this, please go to BEMOSS&trade; main folder and delete "cassandra_settings.txt" from both the BEMOSS&trade; core and the BEMOSS&trade; node. After this, when you run BEMOSS&trade;, it should ask you for database parameters again. This time, please make sure to use same parameters for all nodes and the core. 
 
 **Step 4. Configure Multi-node Public-Private Key**<br>
-To allow secure multi-node communications, please exchange the public keys (client and server) between the core and the node.  To do this, please navigate to BEMOSS3.5>>Agents>>MultiNodeAgent>>public_keys folder. 
+Two sets of public/private keys are randomly generated at BEMOSS&trade; installation time. However, the public keys need to be exchanged between the node and the core.  
 
-For the BEMOSS Core, please provide "client1.key" and "server1.key" to each BEMOSS node.
-For the BEMOSS Node X, please provide "clientX.key" and "serverX.key" to the BEMOSS core.
+To do this, please navigate to BEMOSS3.5>>Agents>>MultiNodeAgent>>public_keys folder. 
+<br>
+For the BEMOSS&trade; Core, please provide "client1.key" and "server1.key" to the BEMOSS&trade; node. In BEMOSS&trade; node, please replace these files (overriding your existing files) in your public_keys folder.
+<br>
+For the BEMOSS&trade; Node, please provide "client2.key" and "server2.key" to the BEMOSS&trade; core. In the BEMOSS&trade; Core, please replace these files (overriding your existing files) in your public_keys folder.
 
-For the BEMOSS Core, please save "clientX.key" and "serverX.key" to your public_keys folder.
-For the BEMOSS Node X, please save "client1.key" and "server1.key" to your public_keys folder.
 
 -------------------------------------
 [ [Back to WikiHome] ](https://github.com/bemoss/BEMOSS3.5/wiki)
