@@ -68,7 +68,7 @@ Change the ip (highlighted in yellow) inside "address" line into your system's i
 # Step 5 - Configure WattStopper BACnet Device (Optional)
 If you have WattStopper load controllers, please follow the steps below to allow BEMOSS&trade; connection with such devices.
 Open the "wattstopper_config.csv" located in DeviceAPI/Bacnetdata folder, as shown below.
-<img src="https://github.com/bemoss/wiki_images/blob/master/folder.PNG" width="600"><br>
+<img src="https://github.com/bemoss/wiki_images/blob/master/update.PNG" width="600"><br>
 
 A Wattstopper controller can be configured with any number of devices, assign a unique number preferably serially to each wattstopper device connected behind watt stopper controller and fill the Device Number column. Depending upon number of devices inserted unique device numbers added, BEMOSS&trade can discover these devices.; <br>
 
