@@ -3,7 +3,7 @@
 -------------------------------------
 # **BEMOSS&trade; v3.5** #
 
-BEMOSS&trade; v3.5 has been released in April 2017. It is developed on VOLTTRON v3.5.  Please refer to the table below that compares BEMOSS&trade; v3.5, v2.0 and v1.2.
+BEMOSS&trade; v3.5 was released in June 2017. It is developed on VOLTTRON v3.5.  Please refer to the table below that compares BEMOSS&trade; v3.5, v2.0 and v1.2.
 
 ![](https://github.com/bemoss/wiki_images/blob/master/BEMOSS3.5_feature.png)
 
